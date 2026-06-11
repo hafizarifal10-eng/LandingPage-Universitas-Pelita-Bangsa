@@ -1,31 +1,32 @@
 <!doctype html>
-<html lang="en">
+<html lang="id">
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>Pelita Bangsa Cikarang — TLU Landing Page</title>
+  <title>Pelita Bangsa Cikarang — Landing Page</title>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
   <header class="site-header">
     <div class="container header-inner">
+        <img src="Logo-Universitas-Pelita-Bangsa-UPB-Format-PNG-CDR-EPS-SVG-PDF-AI-300x228.png" alt="Logo Universitas Pelita Bangsa" class="site-logo">
       <a class="brand" href="#">Pelita Bangsa Cikarang</a>
 
       <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">☰</button>
 
       <nav class="site-nav" id="siteNav">
         <ul class="nav-list">
-          <li><a href="#">Home</a></li>
+          <li><a href="#">Beranda</a></li>
           <li class="has-dropdown">
-            <a href="#" class="drop-toggle">About ▾</a>
+            <a href="#" class="drop-toggle">Tentang ▾</a>
             <ul class="dropdown">
-              <li><a href="#about">About Campus</a></li>
-              <li><a href="#programs">Programs</a></li>
-              <li><a href="#admissions">Admissions</a></li>
+              <li><a href="#about">Tentang Kampus</a></li>
+              <li><a href="#programs">Fakultas</a></li>
+              <li><a href="#contact">Pendaftaran</a></li>
             </ul>
           </li>
-          <li><a href="#facilities">Facilities</a></li>
-          <li><a href="#contact">Contact</a></li>
+          <li><a href="#facilities">Fasilitas</a></li>
+          <li><a href="#contact">Kontak</a></li>
         </ul>
       </nav>
     </div>
@@ -34,37 +35,48 @@
   <main>
     <section class="hero">
       <div class="container hero-inner">
-        <h1>Welcome to Pelita Bangsa Campus — Cikarang</h1>
-        <p class="lead">Teknologi, Learning, and Unity — building your future in Cikarang with a strong blue spirit.</p>
+        <h1>Selamat Datang di Kampus Pelita Bangsa — Cikarang</h1>
+        <p class="lead">Bersiaplah membangun masa depan dengan inovasi, pendidikan, dan semangat kebersamaan di Cikarang.</p>
         <div class="hero-actions">
-          <a class="btn btn-primary" href="#admissions">Apply Now</a>
-          <a class="btn btn-outline" href="#about">Learn More</a>
+          <a class="btn btn-primary" href="#contact">Daftar Sekarang</a>
+          <a class="btn btn-outline" href="#about">Pelajari Lebih Lanjut</a>
         </div>
       </div>
     </section>
 
     <section id="about" class="section">
       <div class="container">
-        <h2>About Pelita Bangsa Campus — Cikarang</h2>
-        <p>Pelita Bangsa Campus in Cikarang focuses on applied technology and industry collaboration. Our campus delivers modern facilities, practical curricula, and strong local partnerships to prepare students for real-world careers.</p>
+        <h2>Tentang Kampus Pelita Bangsa — Cikarang</h2>
+        <p class="about-desc">Universitas Pelita Bangsa (UPB) adalah perguruan tinggi hasil transformasi dari beberapa institut pendidikan tinggi. Kampus ini berdiri pada lahan seluas 11.603 m2 di kawasan strategis Cikarang Pusat, dikelilingi kawasan industri besar dan pusat pertumbuhan ekonomi.</p>
+        <p class="about-desc">UPB fokus pada pengembangan kompetensi praktis dan riset yang relevan dengan kebutuhan industri, serta menyediakan lingkungan belajar yang mendukung kreativitas dan kolaborasi mahasiswa.</p>
       </div>
     </section>
 
-    <section id="programs" class="section alt">
+    <section id="programs" class="section alt programs">
       <div class="container">
-        <h2>Programs</h2>
+        <div class="program-header">
+          <img class="campus-logo" src="Logo-Universitas-Pelita-Bangsa-UPB-Format-PNG-CDR-EPS-SVG-PDF-AI-300x228.png" alt="Logo Universitas Pelita Bangsa">
+          <div class="program-intro">
+            <h2>Fakultas</h2>
+            <p>Pelita Bangsa menghadirkan empat fakultas unggulan untuk mendukung pengembangan kompetensi, kreativitas, dan daya saing global.</p>
+          </div>
+        </div>
         <div class="cards">
           <div class="card">
-            <h3>Computer Science</h3>
-            <p>Industry-driven CS programs with internship pathways.</p>
+            <h3>Fakultas Teknik</h3>
+            <p>Program teknik dengan fokus pada inovasi, riset, dan pengembangan keterampilan praktis.</p>
           </div>
           <div class="card">
-            <h3>Engineering</h3>
-            <p>Hands-on labs and project-based learning.</p>
+            <h3>Fakultas Ekonomi dan Bisnis</h3>
+            <p>Program manajemen, akuntansi, dan kewirausahaan untuk era bisnis modern.</p>
           </div>
           <div class="card">
-            <h3>Business & Management</h3>
-            <p>Entrepreneurship and management for the modern economy.</p>
+            <h3>Fakultas Keguruan dan Ilmu Pendidikan</h3>
+            <p>Program pendidikan yang mempersiapkan pendidik profesional dan inovator kurikulum.</p>
+          </div>
+          <div class="card">
+            <h3>Fakultas Hukum</h3>
+            <p>Program hukum yang kuat dengan fokus pada advokasi, etika, dan kebijakan publik.</p>
           </div>
         </div>
       </div>
@@ -72,22 +84,42 @@
 
     <section id="facilities" class="section">
       <div class="container">
-        <h2>Facilities</h2>
-        <p>Modern classrooms, labs, library, and student support geared for success.</p>
+        <h2>Fasilitas</h2>
+        <p class="facilities-lead">Kami menyediakan fasilitas lengkap untuk mendukung proses belajar mengajar dan pengembangan kompetensi mahasiswa.</p>
+
+        <div class="facilities-grid">
+          <article class="facility-card">
+            <img src="lab komputer.jpg" alt="Laboratorium Komputer">
+            <h3>Laboratorium Komputer</h3>
+            <p>Laboratorium modern dengan perangkat keras dan lunak terkini untuk praktik pemrograman, jaringan, dan penelitian teknologi informasi.</p>
+          </article>
+
+          <article class="facility-card">
+            <img src="perpustakaan.jpg" alt="Perpustakaan Kampus">
+            <h3>Perpustakaan</h3>
+            <p>Perpustakaan lengkap dengan koleksi buku akademik, ruang baca nyaman, dan akses jurnal elektronik untuk mendukung studi dan riset.</p>
+          </article>
+
+          <article class="facility-card">
+            <img src="Ruang kelas.jpeg" alt="Ruang Kelas">
+            <h3>Ruang Kelas</h3>
+            <p>Ruang kelas ber-AC dan dilengkapi teknologi presentasi untuk mendukung pembelajaran interaktif dan diskusi kelompok.</p>
+          </article>
+        </div>
       </div>
     </section>
 
     <section id="contact" class="section contact">
       <div class="container">
-        <h2>Contact</h2>
-        <p>Email: info@pelitabangsacikarang.ac.id | Phone: (021) 555-0123</p>
+        <h2>Kontak</h2>
+        <p>Email: info@pelitabangsacikarang.ac.id | Telepon: (021) 555-0123</p>
       </div>
     </section>
   </main>
 
   <footer class="site-footer">
     <div class="container">
-      <p>© Pelita Bangsa Campus — Cikarang</p>
+      <p>© Kampus Pelita Bangsa — Cikarang</p>
     </div>
   </footer>
 
