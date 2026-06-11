@@ -1,6 +1,7 @@
 # LandingPageWebsite
 
-TLU landing page (Pelita Bangsa Campus, Cikarang version) — single main page built with HTML, CSS, and JS.
+Landing page Kampus Pelita Bangsa
+
 
 How to run locally:
 
